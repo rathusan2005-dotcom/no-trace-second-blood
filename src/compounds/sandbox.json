@@ -1,0 +1,164 @@
+{
+  "id": "nt2-sandbox",
+  "name": "NT2 Sandbox Yard",
+  "theme": "noirRain",
+  "bounds": {
+    "minX": -24,
+    "maxX": 24,
+    "minZ": -24,
+    "maxZ": 24
+  },
+  "ground": {
+    "width": 64,
+    "depth": 64,
+    "color": "#1a2029",
+    "material": "asphaltWet"
+  },
+  "spawn": {
+    "x": 0,
+    "z": 10,
+    "floor": 0,
+    "yaw": 3.14159
+  },
+  "extraction": {
+    "x": 0,
+    "z": 14,
+    "radius": 2.4,
+    "floor": 0
+  },
+  "objectives": [],
+  "buildings": [],
+  "walls": [
+    {
+      "id": "perimeter-north",
+      "x": 0,
+      "z": -18,
+      "width": 36,
+      "depth": 0.6,
+      "height": 3.2,
+      "floor": "all",
+      "material": "pouredConcrete",
+      "color": "#262c36",
+      "blackCap": true
+    },
+    {
+      "id": "perimeter-west",
+      "x": -18,
+      "z": 0,
+      "width": 0.6,
+      "depth": 36,
+      "height": 3.2,
+      "floor": "all",
+      "material": "pouredConcrete",
+      "color": "#262c36",
+      "blackCap": true
+    },
+    {
+      "id": "perimeter-east",
+      "x": 18,
+      "z": 0,
+      "width": 0.6,
+      "depth": 36,
+      "height": 3.2,
+      "floor": "all",
+      "material": "pouredConcrete",
+      "color": "#262c36",
+      "blackCap": true
+    },
+    {
+      "id": "perimeter-south",
+      "x": 0,
+      "z": 18,
+      "width": 36,
+      "depth": 0.6,
+      "height": 1.2,
+      "floor": "all",
+      "material": "pouredConcrete",
+      "color": "#262c36",
+      "isRailing": true,
+      "blocksSight": false
+    }
+  ],
+  "slabs": [],
+  "ramps": [],
+  "props": [
+    {
+      "id": "lamp-center-north",
+      "kind": "lightPole",
+      "x": -6,
+      "z": -4,
+      "width": 0.3,
+      "height": 5.5,
+      "depth": 0.3,
+      "color": "#2a303b",
+      "floor": 0,
+      "blocksSight": false
+    },
+    {
+      "id": "lamp-east",
+      "kind": "lightPole",
+      "x": 8,
+      "z": 4,
+      "width": 0.3,
+      "height": 5.5,
+      "depth": 0.3,
+      "color": "#2a303b",
+      "floor": 0,
+      "blocksSight": false
+    },
+    {
+      "id": "test-crate-1",
+      "kind": "crate",
+      "x": -4,
+      "z": -2,
+      "width": 1.4,
+      "height": 1.1,
+      "depth": 1.4,
+      "color": "#4f463c",
+      "floor": 0
+    },
+    {
+      "id": "test-container-1",
+      "kind": "container",
+      "x": 6,
+      "z": -8,
+      "width": 2.6,
+      "height": 2.7,
+      "depth": 6.2,
+      "color": "#3d4c5c",
+      "material": "corrugatedSteel",
+      "floor": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "sodium-north",
+      "kind": "sodium",
+      "x": -6,
+      "y": 5.2,
+      "z": -4,
+      "color": "#ffb25c",
+      "intensity": 16,
+      "distance": 22,
+      "decay": 1.6
+    },
+    {
+      "id": "sodium-east",
+      "kind": "sodium",
+      "x": 8,
+      "y": 5.2,
+      "z": 4,
+      "color": "#ffae54",
+      "intensity": 14,
+      "distance": 20,
+      "decay": 1.6
+    }
+  ],
+  "guards": [],
+  "cameras": [],
+  "lockedDoors": [],
+  "keys": [],
+  "hidingSpots": [],
+  "terminals": [],
+  "loreItems": []
+}
